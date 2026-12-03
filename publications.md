@@ -55,7 +55,7 @@ body {
 }
 
 .publication-list .authors {
-    font-weight: 170 !important;
+    font-weight: 230 !important;
 }
     
 </style>

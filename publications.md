@@ -54,6 +54,14 @@ body {
 
 <div class="publication-list" markdown="1">
 
+## arXiv
+
+[Living Neurosheets: Engineering readily deployable neural architectures](https://www.biorxiv.org/content/10.64898/2025.11.28.691240v2.abstract), bioRxiv.
+<br />Upadhyay, Kazemi, Kim, Zhang, Yuan, Dou, Kang, Saif, Kong, Beggs, Gritton, Gazzola.
+
+[A Tendon-Driven Robotic Jellyfish with Constrained Soft Actuation and Depth Control via Reinforcement Learning](https://arxiv.org/abs/2609.29132), arXiv.
+<br />Peng, Wu, Wang, Deng, Zhang, Chen, Qin, Li
+
 ## Published & In Press
 
 [Soft Snakes in Complex Three-Dimensional Environments: A Computational Framework for Bio-inspired Learning and Navigation](https://arxiv.org/abs/2605.24985), Advanced Science, 2026 (in press).

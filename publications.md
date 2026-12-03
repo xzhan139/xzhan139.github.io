@@ -17,6 +17,9 @@ body {
     margin-top: 0;
     margin-bottom: 30px;
     margin-left: -50px;
+    
+    border-bottom: 1px solid #D3D3D3;
+    padding-bottom: 12px;
 }
     
 .publication-list {

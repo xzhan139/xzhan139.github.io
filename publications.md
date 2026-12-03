@@ -14,6 +14,11 @@ body {
     font-size: 16px;
     line-height: 1.6;
     color: #FFFFFF !important;
+
+    width: 66.67vw;
+    max-width: none;
+    margin-left: calc(5vw - (100vw - 100%) / 2);
+    text-align: left;
 }
 
 .publication-list p {

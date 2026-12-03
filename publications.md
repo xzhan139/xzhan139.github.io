@@ -18,7 +18,7 @@ body {
     margin-bottom: 30px;
     margin-left: -80px;
     
-    border-bottom: 1px solid #D3D3D3;
+    border-bottom: 2px solid #D3D3D3;
     padding-bottom: 8px;
 }
     

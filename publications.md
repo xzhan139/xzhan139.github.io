@@ -4,38 +4,46 @@ title:
 subtitle:
 ---
 
+---
+layout: page
+title:
+subtitle:
+---
 
 <style>
 body {
     background-color: #6A3B51 !important;
-    color: #FFFFFF !important;
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
 }
 
-p, li {
+.publication-list {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
     font-size: 16px;
     line-height: 1.6;
     color: #FFFFFF !important;
 }
 
-a, a:visited {
+.publication-list p {
+    font-family: inherit !important;
+    color: #FFFFFF !important;
+    margin-bottom: 24px;
+}
+
+.publication-list a,
+.publication-list a:visited {
     color: #E8C8D8 !important;
 }
 
-a:hover {
+.publication-list a:hover {
     color: #FFFFFF !important;
 }
 
-strong, b {
+.publication-list strong {
     color: #FFFFFF !important;
     font-weight: 600;
 }
-
-p {
-    margin-bottom: 24px;
-}
 </style>
+
+<div class="publication-list" markdown="1">
 
 
 [Neuronal innervation regulates the secretion of neurotrophic myokines and exosomes from
@@ -78,4 +86,4 @@ Gazzola, Rogers, Bashir. († equal contribution)
 [A soft wearable sleeve for joint stiffness modulation](https://ieeexplore.ieee.org/abstract/document/7576777), **IEEE Advanced Intelligent Mechatronics (AIM)**, 2016.
 <br />**Zhang**, Singh, Krishnan.  
 
-
+</div>

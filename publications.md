@@ -70,7 +70,7 @@ body {
 [Soft Snakes in Complex Three-Dimensional Environments: A Computational Framework for Bio-inspired Learning and Navigation](https://arxiv.org/abs/2605.24985), Advanced Science, 2026 (in press).
 <br />Zhang, Albazroun, Wang, Cui, Mehta, Gazzola.
 
-[Launch-Induced Vibro-Impact Simulation of Overhung Cables Through Space Robot Joints](),IEEE ICCSSE, 2026 (in press).
+[Launch-Induced Vibro-Impact Simulation of Overhung Cables Through Space Robot Joints](), IEEE ICCSSE, 2026 (in press).
 <br />Cheung, Wu, Shi, Zhou, Zhang, Duan.
 
 [Neuronal innervation regulates the secretion of neurotrophic myokines and exosomes from

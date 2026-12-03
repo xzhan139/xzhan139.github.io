@@ -16,7 +16,7 @@ body {
     color: #FFFFFF !important;
     margin-top: 0;
     margin-bottom: 30px;
-    margin-left: -50px;
+    margin-left: -80px;
     
     border-bottom: 1px solid #D3D3D3;
     padding-bottom: 8px;

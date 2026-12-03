@@ -4,12 +4,6 @@ title:
 subtitle:
 ---
 
----
-layout: page
-title:
-subtitle:
----
-
 <style>
 body {
     background-color: #6A3B51 !important;

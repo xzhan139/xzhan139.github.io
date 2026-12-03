@@ -9,6 +9,16 @@ body {
     background-color: #6A3B51 !important;
 }
 
+.publication-list h2 {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+    font-size: 32px;
+    font-weight: 500;
+    color: #FFFFFF !important;
+    margin-top: 0;
+    margin-bottom: 30px;
+    margin-left: -20px;
+}
+    
 .publication-list {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
     font-size: 18px;
@@ -44,6 +54,13 @@ body {
 
 <div class="publication-list" markdown="1">
 
+## Published
+
+[Soft Snakes in Complex Three-Dimensional Environments: A Computational Framework for Bio-inspired Learning and Navigation](https://arxiv.org/abs/2605.24985), Advanced Science, 2026 (in press).
+<br />Zhang, Albazroun, Wang, Cui, Mehta, Gazzola.
+
+[Launch-Induced Vibro-Impact Simulation of Overhung Cables Through Space Robot Joints](),IEEE ICCSSE, 2026 (in press).
+<br />Cheung, Wu, Shi, Zhou, Zhang, Duan.
 
 [Neuronal innervation regulates the secretion of neurotrophic myokines and exosomes from
 skeletal muscle](https://www.pnas.org/doi/10.1073/pnas.2313590121), Proceedings of the National Academy of Sciences, 2024.

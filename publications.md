@@ -116,6 +116,6 @@ Gazzola, Rogers, Bashir. († equal contribution)</span>
 <br /><span class="authors" markdown="1">Zhang, Krishnan.</span>
 
 [A soft wearable sleeve for joint stiffness modulation](https://ieeexplore.ieee.org/abstract/document/7576777), IEEE Advanced Intelligent Mechatronics (AIM), 2016.
-<br />Zhang, Singh, Krishnan.  
+<br /><span class="authors" markdown="1">Zhang, Singh, Krishnan.</span> 
 
 </div>

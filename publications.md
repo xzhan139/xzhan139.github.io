@@ -42,7 +42,7 @@ body {
 
 .publication-list a,
 .publication-list a:visited {
-    color: #f6eaf0 !important;
+    color: #F5DFEA !important;
 }
 
 .publication-list a:hover {

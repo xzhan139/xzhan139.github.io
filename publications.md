@@ -10,12 +10,29 @@ body {
     color: #FFFFFF;
 }
 
-a {
+.main-content {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #FFFFFF;
+}
+
+.main-content a {
     color: #E8C8D8;
 }
 
-a:hover {
+.main-content a:hover {
     color: #FFFFFF;
+}
+
+.main-content strong {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.main-content p {
+    margin-bottom: 24px;
 }
 </style>
 

@@ -17,7 +17,7 @@ body {
 
     width: 66.67vw;
     max-width: none;
-    margin-left: calc(5vw - (100vw - 100%) / 2);
+    margin-left: calc(10vw - (100vw - 100%) / 2);
     text-align: left;
 }
 

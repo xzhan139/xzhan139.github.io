@@ -19,7 +19,7 @@ body {
     margin-left: -50px;
     
     border-bottom: 1px solid #D3D3D3;
-    padding-bottom: 12px;
+    padding-bottom: 8px;
 }
     
 .publication-list {

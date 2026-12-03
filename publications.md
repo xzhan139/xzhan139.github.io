@@ -53,6 +53,11 @@ body {
     color: #FFFFFF !important;
     font-weight: 500;
 }
+
+.publication-list .authors {
+    font-weight: 300 !important;
+}
+    
 </style>
 
 <div class="publication-list" markdown="1">
@@ -60,7 +65,7 @@ body {
 ## arXiv
 
 [Living Neurosheets: Engineering readily deployable neural architectures](https://www.biorxiv.org/content/10.64898/2025.11.28.691240v2.abstract), bioRxiv.
-<br />Upadhyay, Kazemi, Kim, Zhang, Yuan, Dou, Kang, Saif, Kong, Beggs, Gritton, Gazzola.
+<br /><span class="authors" markdown="1">Upadhyay, Kazemi, Kim, Zhang, Yuan, Dou, Kang, Saif, Kong, Beggs, Gritton, Gazzola.</span>
 
 [A Tendon-Driven Robotic Jellyfish with Constrained Soft Actuation and Depth Control via Reinforcement Learning](https://arxiv.org/abs/2609.29132), arXiv.
 <br />Peng, Wu, Wang, Deng, Zhang, Chen, Qin, Li

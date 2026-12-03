@@ -4,34 +4,35 @@ title:
 subtitle:
 ---
 
+
 <style>
 body {
-    background-color: #6A3B51;
-    color: #FFFFFF;
+    background-color: #6A3B51 !important;
+    color: #FFFFFF !important;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
 }
 
-.main-content {
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+p, li {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
     font-size: 16px;
-    font-weight: 400;
     line-height: 1.6;
-    color: #FFFFFF;
+    color: #FFFFFF !important;
 }
 
-.main-content a {
-    color: #E8C8D8;
+a, a:visited {
+    color: #E8C8D8 !important;
 }
 
-.main-content a:hover {
-    color: #FFFFFF;
+a:hover {
+    color: #FFFFFF !important;
 }
 
-.main-content strong {
-    color: #FFFFFF;
+strong, b {
+    color: #FFFFFF !important;
     font-weight: 600;
 }
 
-.main-content p {
+p {
     margin-bottom: 24px;
 }
 </style>

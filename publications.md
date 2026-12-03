@@ -16,7 +16,7 @@ body {
     color: #FFFFFF !important;
     margin-top: 0;
     margin-bottom: 30px;
-    margin-left: -20px;
+    margin-left: -50px;
 }
     
 .publication-list {
@@ -54,7 +54,7 @@ body {
 
 <div class="publication-list" markdown="1">
 
-## Published
+## Published & In Press
 
 [Soft Snakes in Complex Three-Dimensional Environments: A Computational Framework for Bio-inspired Learning and Navigation](https://arxiv.org/abs/2605.24985), Advanced Science, 2026 (in press).
 <br />Zhang, Albazroun, Wang, Cui, Mehta, Gazzola.

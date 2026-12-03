@@ -15,7 +15,7 @@ body {
     line-height: 1.6;
     color: #FFFFFF !important;
 
-    width: 66.67vw;
+    width: 73vw;
     max-width: none;
     margin-left: calc(10vw - (100vw - 100%) / 2);
     text-align: left;

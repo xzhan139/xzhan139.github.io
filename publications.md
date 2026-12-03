@@ -11,7 +11,7 @@ body {
 
 .publication-list {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
-    font-size: 16px;
+    font-size: 18px;
     line-height: 1.6;
     color: #FFFFFF !important;
 

@@ -12,7 +12,7 @@ body {
 .publication-list h2 {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
     font-size: 32px;
-    font-weight: 500;
+    font-weight: 300;
     color: #FFFFFF !important;
     margin-top: 0;
     margin-bottom: 30px;
@@ -51,7 +51,7 @@ body {
 
 .publication-list strong {
     color: #FFFFFF !important;
-    font-weight: 600;
+    font-weight: 500;
 }
 </style>
 
